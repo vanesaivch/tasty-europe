@@ -1,0 +1,10 @@
+# Virtual Environment and environment files
+.venv/
+.env
+.env.*
+
+# Python cache files
+__pycache__/
+
+# Sqlite database files
+db.sqlite3

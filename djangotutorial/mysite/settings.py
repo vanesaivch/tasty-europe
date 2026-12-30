@@ -41,6 +41,7 @@ INSTALLED_APPS = [
     'django.contrib.staticfiles',
     'recipes',
     'home',
+    'users',
 ]
 
 MIDDLEWARE = [

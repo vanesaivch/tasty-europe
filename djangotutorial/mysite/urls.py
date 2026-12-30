@@ -18,9 +18,11 @@ from django.contrib import admin
 from django.urls import path, include
 from recipes import views as recipe_views
 from home import views as home_views
+from users import views as user_views
 
 urlpatterns = [
     path('admin/', admin.site.urls),
-    path('recipes/', recipe_views.index, name='recipes_index'),
+    path('recipes/', recipe_views.index, name='recipe_list'),
     path('', home_views.index, name='home_index'),
+    path('users/', user_views.index, name='user_profile'),
 ]

@@ -29,6 +29,9 @@ DEBUG = os.environ.get('DEBUG') == 'True'
 
 ALLOWED_HOSTS = ['.onrender.com', '127.0.0.1']
 
+# CSRF TRUSTED ORIGINS
+
+CSRF_TRUSTED_ORIGINS = ['https://tasty-europe.onrender.com', 'http://127.0.0.1:8000']
 
 # Application definition
 
